@@ -1,0 +1,14 @@
+{
+  "schema_version": "1.0",
+  "name": "Example golden reference",
+  "smoothing": "1/12",
+  "ppo": 48,
+  "unit": "SPL",
+  "freq_range_hz": [200, 16000],
+  "tolerance_db": 3,
+  "notes": "Replace frequency_response with data from: python spc.py capture-reference --output reference.json",
+  "frequency_response": {
+    "freq_hz": [200, 1000, 5000, 10000, 16000],
+    "magnitude_db": [75.0, 78.0, 76.5, 74.0, 70.0]
+  }
+}
